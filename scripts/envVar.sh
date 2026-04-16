@@ -3,7 +3,7 @@
 
 
 
-export FABRIC_CFG_PATH=${PWD}/../../blockchain/artifacts/channel/config
+export FABRIC_CFG_PATH=${PWD}/../E-Vault/artifacts/channel/config
 
 export CORE_PEER_TLS_ENABLED=true
 export ORDERER_CA=${PWD}/../artifacts/channel/crypto-config/ordererOrganizations/orderer.com/orderers/orderer1.com/msp/tlscacerts/tlsca.orderer.com-cert.pem
