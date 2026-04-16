@@ -1,0 +1,51 @@
+{
+    "name": "Contract Management-org1",
+    "version": "1.0.0",
+    "client": {
+        "organization": "org1",
+        "connection": {
+            "timeout": {
+                "peer": {
+                    "endorser": "300"
+                }
+            }
+        }
+    },
+    "organizations": {
+        "org1": {
+            "mspid": "org1MSP",
+            "peers": [
+                "peer1.org1.com"
+            ],
+            "certificateAuthorities": [
+                "ca.org1.com"
+            ]
+        }
+    },
+    "peers": {
+        "peer1.org1.com": {
+            "url": "grpcs://peer1.org1.com:7051",
+            "tlsCACerts": {
+                "pem": "-----BEGIN CERTIFICATE-----\nMIICFTCCAbygAwIBAgITYk+vlQHfqvl4LHLPzq5+gFuu0jAKBggqhkjOPQQDAjBo\nMQswCQYDVQQGEwJVUzEXMBUGA1UECBMOTm9ydGggQ2Fyb2xpbmExFDASBgNVBAoT\nC0h5cGVybGVkZ2VyMQ8wDQYDVQQLEwZGYWJyaWMxGTAXBgNVBAMTEGZhYnJpYy1j\nYS1zZXJ2ZXIwHhcNMjYwNDE1MDcxMzAwWhcNNDEwNDExMDcxMzAwWjBoMQswCQYD\nVQQGEwJVUzEXMBUGA1UECBMOTm9ydGggQ2Fyb2xpbmExFDASBgNVBAoTC0h5cGVy\nbGVkZ2VyMQ8wDQYDVQQLEwZGYWJyaWMxGTAXBgNVBAMTEGZhYnJpYy1jYS1zZXJ2\nZXIwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARlv+9ZQbFVSm1IZ26ADD1WIsZ4\nMZB6Q3KdMZbEQpYyXumIr9NMsC8cOfUKD4Pg/FHNcPJsqLYCxqOA+DaB+jgwo0Uw\nQzAOBgNVHQ8BAf8EBAMCAQYwEgYDVR0TAQH/BAgwBgEB/wIBATAdBgNVHQ4EFgQU\n9fwEtOMiJAsFS8+KY/mY7tmYd40wCgYIKoZIzj0EAwIDRwAwRAIgP7ad5DyWF67U\n3MD+N2h/KwgOWr9Y8nPUU3FxII1sNAMCIDZlNXjSEY2jmG1SCk5wk7Jktwr+ddgl\nPtVNGhyCxsuu\n-----END CERTIFICATE-----\n"
+            },
+            "grpcOptions": {
+                "ssl-target-name-override": "peer1.org1.com",
+                "hostnameOverride": "peer1.org1.com"
+            }
+        }
+
+	
+    },
+    "certificateAuthorities": {
+        "ca.org1.com": {
+            "url": "https://localhost:7054",
+            "caName": "ca.org1.com",
+            "tlsCACerts": {
+                "pem": "-----BEGIN CERTIFICATE-----\nMIICFTCCAbygAwIBAgITYk+vlQHfqvl4LHLPzq5+gFuu0jAKBggqhkjOPQQDAjBo\nMQswCQYDVQQGEwJVUzEXMBUGA1UECBMOTm9ydGggQ2Fyb2xpbmExFDASBgNVBAoT\nC0h5cGVybGVkZ2VyMQ8wDQYDVQQLEwZGYWJyaWMxGTAXBgNVBAMTEGZhYnJpYy1j\nYS1zZXJ2ZXIwHhcNMjYwNDE1MDcxMzAwWhcNNDEwNDExMDcxMzAwWjBoMQswCQYD\nVQQGEwJVUzEXMBUGA1UECBMOTm9ydGggQ2Fyb2xpbmExFDASBgNVBAoTC0h5cGVy\nbGVkZ2VyMQ8wDQYDVQQLEwZGYWJyaWMxGTAXBgNVBAMTEGZhYnJpYy1jYS1zZXJ2\nZXIwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARlv+9ZQbFVSm1IZ26ADD1WIsZ4\nMZB6Q3KdMZbEQpYyXumIr9NMsC8cOfUKD4Pg/FHNcPJsqLYCxqOA+DaB+jgwo0Uw\nQzAOBgNVHQ8BAf8EBAMCAQYwEgYDVR0TAQH/BAgwBgEB/wIBATAdBgNVHQ4EFgQU\n9fwEtOMiJAsFS8+KY/mY7tmYd40wCgYIKoZIzj0EAwIDRwAwRAIgP7ad5DyWF67U\n3MD+N2h/KwgOWr9Y8nPUU3FxII1sNAMCIDZlNXjSEY2jmG1SCk5wk7Jktwr+ddgl\nPtVNGhyCxsuu\n-----END CERTIFICATE-----\n"
+            },
+            "httpOptions": {
+                "verify": false
+            }
+        }
+    }
+}

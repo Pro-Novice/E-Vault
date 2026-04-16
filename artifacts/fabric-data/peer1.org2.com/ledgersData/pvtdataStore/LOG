@@ -1,0 +1,17 @@
+=============== Apr 15, 2026 (UTC) ===============
+07:36:13.147057 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+07:36:13.165390 db@open opening
+07:36:13.165595 version@stat F·[] S·0B[] Sc·[]
+07:36:13.170814 db@janitor F·2 G·0
+07:36:13.170837 db@open done T·5.425426ms
+07:36:13.170861 db@close closing
+07:36:13.170896 db@close done T·34.526µs
+=============== Apr 15, 2026 (UTC) ===============
+07:36:13.173553 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+07:36:13.173644 version@stat F·[] S·0B[] Sc·[]
+07:36:13.173651 db@open opening
+07:36:13.173671 journal@recovery F·1
+07:36:13.173957 journal@recovery recovering @1
+07:36:13.175401 version@stat F·[] S·0B[] Sc·[]
+07:36:13.194002 db@janitor F·2 G·0
+07:36:13.194025 db@open done T·20.368126ms

@@ -1,0 +1,6 @@
+=============== Apr 15, 2026 (UTC) ===============
+07:36:13.042691 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+07:36:13.062366 db@open opening
+07:36:13.062718 version@stat F·[] S·0B[] Sc·[]
+07:36:13.074911 db@janitor F·2 G·0
+07:36:13.074932 db@open done T·12.549913ms

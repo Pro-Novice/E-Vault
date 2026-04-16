@@ -1,0 +1,2 @@
+Installed chaincodes on peer:
+Package ID: chaincode1_1:eb72409120fee9ba046ebf3c8cf38da50f1324cf59aafd9acc7d350e879d2697, Label: chaincode1_1
